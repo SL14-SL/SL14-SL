@@ -34,13 +34,6 @@ An end-to-end customer retention workflow combining churn risk assessment, autom
 [View repository](https://github.com/SL14-SL/customer-retention-automation)
 
 
-### MLOps Blueprint – Classification & Business Decisioning
-
-An end-to-end MLOps system for customer churn prediction, combining probability estimates with expected-value-based retention decisions under configurable budget constraints. Includes automated training, API serving, model promotion, monitoring, and policy-driven retraining.
-
-[View repository](https://github.com/SL14-SL/mlops-churn-prediction)
-
-
 ### MLOps Blueprint – Time Series Forecasting
 
 An end-to-end MLOps system for sales forecasting with automated
@@ -50,6 +43,13 @@ including persistent MLflow tracking, model promotion, release
 switching, and rollback.
 
 [View repository](https://github.com/SL14-SL/mlops-sales-forecasting)
+
+
+### MLOps Blueprint – Classification & Business Decisioning
+
+An end-to-end MLOps system for customer churn prediction, combining probability estimates with expected-value-based retention decisions under configurable budget constraints. Includes automated training, API serving, model promotion, monitoring, and policy-driven retraining.
+
+[View repository](https://github.com/SL14-SL/mlops-churn-prediction)
 
 
 ### Reusable MLOps Project Template
